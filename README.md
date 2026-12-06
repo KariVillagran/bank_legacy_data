@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Synthetic legacy datasets designed by **Ana Villagrán Ibarra** for university batch-processing and modernization labs. Kept public and archived.
+
+---
+
 # Proyecto de Datos Legacy del Banco XYZ
 
 Este proyecto proporciona los datos necesarios para un desafío de migración y modernización de procesos batch, enfocado en la transformación de sistemas legacy de un banco ficticio, Banco XYZ. Los datos están organizados en archivos CSV que representan distintos informes y operaciones del sistema legacy actual.
